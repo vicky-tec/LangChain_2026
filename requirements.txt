@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+langchain-google-genai
+langchain-text-splitters
+pypdf
+streamlit
+requests
+python-dotenv
+
+
+#python -m pip install -r requirements.txt
